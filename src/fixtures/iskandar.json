@@ -1,0 +1,12 @@
+{
+    "name": "Iskandar",
+    "class": "Rider",
+    "stats": {
+        "atk": 7,
+        "def": 5
+    },
+    "weapons":[
+        "Aionian Hetairoi",
+        "Grand Chariot"
+    ]
+}

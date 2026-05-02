@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "moduleResolution": "node",
+        "baseUrl": ".",
+        "resolveJsonModule": true,
+        "paths": {
+            "/src/*": ["src/*"],
+            "/test/*": ["test/*"]
+        }
+    },
+    "include": ["src/**/*.ts", "test/**/*.ts"]
+}
