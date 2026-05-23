@@ -6,13 +6,13 @@
         "esModuleInterop": true,
         "skipLibCheck": true,
         "forceConsistentCasingInFileNames": true,
-        "moduleResolution": "node",
-        "baseUrl": ".",
+        "moduleResolution": "bundler",
         "resolveJsonModule": true,
         "paths": {
-            "/src/*": ["src/*"],
-            "/test/*": ["test/*"]
-        }
+            "@src/*": ["./src/*"],
+            "@test/*": ["./test/*"]
+        },
+        "types": ["node"]
     },
     "include": ["src/**/*.ts", "test/**/*.ts"]
 }
