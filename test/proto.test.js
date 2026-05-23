@@ -1,5 +1,5 @@
 import {describe, it, expect } from 'vitest'
-import { copy_object } from '@src/utils/clone'
+import { copyObject } from '@src/utils/object-processing'
 
 import iskandar from '@src/fixtures/iskandar.json'
 
@@ -17,14 +17,14 @@ describe('add function', () => {
         }
     }
     it('copies objects', () => {
-        const hero2 = copy_object(hero1)
+        const hero2 = copyObject(hero1)
         expect(hero2.weapons.length).toBe(2)
         expect(hero2.weapons[1]).toBe('Grand Chariot')
         expect(hero2.stats.atk).toBe(10)
         expect(hero1.name).toBe(hero2.name)
     })
     it('keeps values apart', () => {
-        const hero2 = copy_object(hero1)
+        const hero2 = copyObject(hero1)
         hero2.class = 'Berserker'
         hero2.stats.atk = 12
         hero2.stats.def = 4
@@ -35,7 +35,7 @@ describe('add function', () => {
         expect(hero2.stats.atk).toBe(12)
     })
     it('copies and modifies JSON files', () => {
-        const berserker = copy_object(iskandar)
+        const berserker = copyObject(iskandar)
         berserker.class = 'Berserker'
         berserker.stats.atk = 12
         berserker.stats.def = 4
