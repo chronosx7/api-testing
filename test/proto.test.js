@@ -1,7 +1,7 @@
 import {describe, it, expect } from 'vitest'
-import { copy_object } from '/src/utils/clone'
+import { copy_object } from '@src/utils/clone'
 
-import iskandar from '/src/fixtures/iskandar.json'
+import iskandar from '@src/fixtures/iskandar.json'
 
 describe('add function', () => {
     const hero1 = {
